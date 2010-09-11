@@ -1,1 +1,18 @@
-Welcome to the test-more wiki!
+Test::More is the most popular library for writing tests in Perl.
+
+<pre><code>use Test::More tests => 1;
+is( 1 + 1, 2, "one plus one is two" );</code></pre>
+
+test-more contains four libraries.
+
+"Test::Tutorial":http://search.cpan.org/perldoc/Test::Tutorial - Let us take you by the hand and walk through writing your first tests in Perl. Testing is not hard, and it's just like writing any other program.
+
+"Test::Simple":http://search.cpan.org/perldoc/Test::Simple - A gentle introduction to writing tests in Perl using the single most powerful testing function, ok().
+
+"Test::More":http://search.cpan.org/perldoc/Test::More - Upward compatible with Test::Simple, Test::More provides most of the testing functions you will need. This is your Perl testing bread and butter.
+
+"Test::Builder":http://search.cpan.org/perldoc/Test::Builder - When Test::More doesn't do it, write your own test functions using Test::Builder!
+
+(test-more is also known as "Test-Simple":http://search.cpan.org/dist/Test-Simple)
+
+Please join us on @irc.perl.org@ in @#test-more@ or the "test-more-users group":http://groups.google.com/group/test-more-users.

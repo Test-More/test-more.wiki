@@ -1,5 +1,3 @@
-# Introduction
-
 Some core principles guiding the development of Test::Builder and Test::More.
 
 ### It Has To Work

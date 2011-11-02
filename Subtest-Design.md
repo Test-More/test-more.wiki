@@ -9,6 +9,8 @@ From a Test::Builder point of view, a subtest has to do two basic things:
 
 This is accomplished by giving each level of testing it's own EventCoordinator and EventHandler.  Communication is accomplished by handing the subtest's History object back to the parent in an event.
 
+This design tries to keep as much of the complexity of subtests away from the EventHandler authors.  Ideally all they need to worry about is "how deeply am I nested".
+
 ## Creating The New Test State
 
 In TB1, all state resided in the Test::Builder object.  This made creating an isolated subtest difficult, one had to swap out the guts of the singleton with a new object and restore it later.

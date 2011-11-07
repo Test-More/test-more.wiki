@@ -1,3 +1,5 @@
+You don't have to do it this way, but it makes working with remote repositories easier on you and merging your work easier on us.
+
 ## Repository Setup
 
     # Add schwern's repository as a remote called "upstream"

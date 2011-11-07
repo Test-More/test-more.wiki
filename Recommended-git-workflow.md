@@ -10,6 +10,11 @@
     # Not necessary for this example, but helpful.
     git branch --set-upstream Test-Builder1.5 upstream/Test-Builder1.5
 
+git 1.6 users will not have `git branch --set-upstream` and will have to do it manually.
+
+    # Instead of git branch --set-upstream Test-Builder1.5 upstream/Test-Builder1.5
+    git config branch.Test-Builder1.5.remote upstream
+    git config branch.Test-Builder1.5.merge refs/heads/Test-Builder1.5
 
 ## Feature branch management
 

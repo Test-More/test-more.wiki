@@ -1,11 +1,18 @@
 You don't have to do it this way, but it makes working with remote repositories easier on you and merging your work easier on us.
 
+We use the "Fork + Pull" model of development wherein you work in your own copy of the repository (the fork) and we pull your changes in.
+
+If you get confused, let us know and we can help.  [Stack Overflow](http://stackoverflow.com/) is another great place for getting git help.  If working with git gets to be too frustrating, we will *always* accept normal patches.  We'd rather have you submitting patches than fighting git.
+
 ## Repository Setup
+
+    First, fork and clone https://github.com/schwern/test-more normally.
+    See http://help.github.com/fork-a-repo/ for instructions.
 
     # Add schwern's repository as a remote called "upstream"
     git remote add upstream git://github.com/schwern/test-more.git
 
-    # Fetch and merge it into your repo
+    # Fetch and merge schwern's repository into your repo
     git pull upstream
 
     # Set your Test-Builder1.5 to track upstream/Test-Builder1.5
@@ -20,8 +27,10 @@ You don't have to do it this way, but it makes working with remote repositories 
 
 ## Feature branch management
 
+For each issue you work on, do not work in the Test-Builder1.5 branch.  Make your own branch for each issue.  This will keep your work untangled and allow you to work on multiple issues at once.
+
     # Branch off of the upstream Test-Builder1.5, not yours
-    git checkout -b feature/something upstream/Test-Builder1.5
+    git checkout -b issue/123 upstream/Test-Builder1.5
 
     # You're now in a local feature branch tracking upstream/Test-Builder1.5
     # Work and commit normally
@@ -50,9 +59,10 @@ You don't have to do it this way, but it makes working with remote repositories 
     make test
 
     # Push your branch to Github
-    git push origin feature/something
+    git push origin issue/123
 
     Issue a pull request on Github.
+    See http://help.github.com/send-pull-requests/ for instructions.
 
 Branching off upstream/Test-Builder1.5 instead of your Test-Builder1.5 means you can update in one step (git pull) instead of two (first pull from upstream to origin and then from origin to your branch).
 

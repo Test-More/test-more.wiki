@@ -1,0 +1,25 @@
+## 1. [Add](https://github.com/schwern/test-more/issues/new) or [find](https://github.com/schwern/test-more/issues) an issue covering what you want to do.
+
+If you're looking for something to do, may we recommend...
+
+ - [Easy](https://github.com/schwern/test-more/issues?labels=Easy%2CTest-Builder2&sort=created&direction=desc&state=open&page=1) tasks are easy.
+ - [Gardening](https://github.com/schwern/test-more/issues?labels=Gardening%2CTest-Builder2&sort=created&direction=desc&state=open&page=1) tasks are refactorings and other cleanups.
+ - [Docs](https://github.com/schwern/test-more/issues?labels=Docs%2CTest-Builder2&sort=created&direction=desc&state=open&page=1) tasks are for documentation.
+
+## 2. Comment in the issue that you're working on it.
+
+## 3. Do the work.
+
+You can use our [recommended workflow](https://github.com/schwern/test-more/wiki/Recommended-Git-Workflow) or your own.
+
+We will always access patches emailed to schwern@pobox.com.
+
+## 4. Issue a [pull request](http://help.github.com/send-pull-requests/).
+
+Or email the patch to schwern@pobox.com.
+
+## 5. Discuss any issues found with the patch.
+
+## 6. A collaborator will merge the patch and close the issue.
+
+If you feel things have stalled, feel free to say "ping" in a comment on the issue to wake us up.

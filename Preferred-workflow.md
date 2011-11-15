@@ -12,7 +12,7 @@ If you're looking for something to do, may we recommend...
 
 ## 3. Do the work.
 
-You can use our [recommended workflow](https://github.com/schwern/test-more/wiki/Recommended-Git-Workflow) or your own.
+You can use our [recommended workflow](https://github.com/schwern/test-more/wiki/Recommended-Git-Workflow) or your own.  Please follow the [testing guidelines](https://github.com/schwern/test-more/wiki/Writing-tests) as writing tests for a test library is *special*.
 
 It's ok to do just part of the work.  For example, if the issue is to "document and test" then you can just document it.
 

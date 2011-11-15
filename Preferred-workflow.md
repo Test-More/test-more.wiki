@@ -12,7 +12,7 @@ If you're looking for something to do, may we recommend...
 
 You can use our [recommended workflow](https://github.com/schwern/test-more/wiki/Recommended-Git-Workflow) or your own.
 
-We will always access patches emailed to schwern@pobox.com.
+It's ok to do just part of the work.  For example, if the issue is to "document and test" then you can just document it.
 
 ## 4. Issue a [pull request](http://help.github.com/send-pull-requests/).
 

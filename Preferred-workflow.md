@@ -1,3 +1,5 @@
+If you're new to git and Github, [Help.GitHub](http://help.github.com/) is the place to start.
+
 ## 1. [Add](https://github.com/schwern/test-more/issues/new) or [find](https://github.com/schwern/test-more/issues) an issue covering what you want to do.
 
 If you're looking for something to do, may we recommend...

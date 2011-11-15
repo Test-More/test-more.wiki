@@ -25,7 +25,9 @@ Here is a test boilerplate:
 
     done_testing;
 
-Test blocks serve to split the test up into manageable chunks, both in terms of variable scope and how much you have to read.  Each test block should strive to handle one method or one situation.  For example...
+Test blocks serve to split the test up into manageable chunks, both in terms of variable scope and how much you have to read.  They also forgive not putting a name on each and every test.
+
+Each test block should strive to handle one method or one situation.  For example...
 
     note "Passing result"; {
         my $result = Test::Builder2::Result->new_result( pass => 1 );

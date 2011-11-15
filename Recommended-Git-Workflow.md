@@ -33,8 +33,11 @@ For each issue you work on, do not work in the Test-Builder1.5 branch.  Make you
     git checkout -b issue/123 upstream/Test-Builder1.5
 
     # You're now in a local feature branch tracking upstream/Test-Builder1.5
-    # Work and commit normally
+    # Work normally, commit often
     ...work work work...
+
+    # When you commit, please mention the issue number in the commit message
+    # Like "For #123".
 
     # Get updates from upstream
     # --rebase explained below

@@ -65,7 +65,8 @@ For each issue you work on, do not work in the Test-Builder1.5 branch.  Make you
     git push origin issue/123
 
     Issue a pull request on Github.
-    See http://help.github.com/send-pull-requests/ for instructions. Remember to go to Branches and select your branch before trying to send the pull request.
+    See http://help.github.com/send-pull-requests/ for instructions. 
+    Remember to go to Branches and select your branch before trying to send the pull request.
 
 Branching off upstream/Test-Builder1.5 instead of your Test-Builder1.5 means you can update in one step (git pull) instead of two (first pull from upstream to origin and then from origin to your branch).
 

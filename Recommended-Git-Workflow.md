@@ -12,8 +12,8 @@ If you get confused, let us know and we can help.  [Stack Overflow](http://stack
     # Add schwern's repository as a remote called "upstream"
     git remote add upstream git://github.com/schwern/test-more.git
 
-    # Fetch and merge schwern's repository into your repo
-    git pull upstream
+    # Fetch schwern's repository
+    git fetch upstream
 
     # Set your Test-Builder1.5 to track upstream/Test-Builder1.5
     # Not necessary for this example, but helpful.

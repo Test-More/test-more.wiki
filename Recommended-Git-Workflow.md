@@ -59,7 +59,7 @@ For each issue you work on, do not work in the Test-Builder1.5 branch.  Make you
     ...fix conflicts...
 
     # Run the whole test suite
-    make test
+    prove -lr t
 
     # Push your branch to Github
     git push origin issue/123

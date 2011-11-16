@@ -10,6 +10,8 @@ If you're looking for something to do, may we recommend...
 
 ## 2. Comment in the issue that you're working on it.
 
+This is especially important if it's a refactoring that's going to touch a lot of files.
+
 ## 3. Do the work.
 
 You can use our [recommended workflow](https://github.com/schwern/test-more/wiki/Recommended-Git-Workflow) or your own.  Please follow the [testing guidelines](https://github.com/schwern/test-more/wiki/Writing-tests) as writing tests for a test library is *special*.

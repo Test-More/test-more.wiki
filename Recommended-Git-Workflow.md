@@ -19,7 +19,11 @@ If you get confused, let us know and we can help.  [Stack Overflow](http://stack
     # Not necessary for this example, but helpful.
     git branch --set-upstream Test-Builder1.5 upstream/Test-Builder1.5
 
-`--set-upstream` was added in git 1.7.  If you're using an earlier git you'll have to edit your branch config manually.
+    # Make sure your Test-Builder1.5 is up to date
+    # Also not strictly necessary, but helpful
+    git pull upstream
+
+`--set-upstream` was added in git 1.7.  If you're using an earlier git you'll have to set your branch config manually.
 
     # Set your Test-Builder1.5 to track upstream/Test-Builder1.5
     git config branch.Test-Builder1.5.remote upstream

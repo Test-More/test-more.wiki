@@ -14,6 +14,8 @@ If you're looking for something to do, may we recommend...
 
 You can use our [recommended workflow](https://github.com/schwern/test-more/wiki/Recommended-Git-Workflow) or your own.  Please follow the [testing guidelines](https://github.com/schwern/test-more/wiki/Writing-tests) as writing tests for a test library is *special*.
 
+Note that documentation can have a much simpler workflow, it's fine to [edit stuff directly on Github](https://github.com/blog/844-forking-with-the-edit-button) and submit like that.  Just try to reference the issue number in the commit message, like "this is for #123".
+
 It's ok to do just part of the work.  For example, if the issue is to "document and test" then you can just document it.
 
 ## 4. Issue a [pull request](http://help.github.com/send-pull-requests/).

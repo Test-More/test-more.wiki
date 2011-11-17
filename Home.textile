@@ -15,4 +15,6 @@ test-more contains four libraries.
 
 (test-more is also known as "Test-Simple":http://search.cpan.org/dist/Test-Simple)
 
-Please join us on @irc.perl.org@ in @#test-more@ or the "test-more-users group":http://groups.google.com/group/test-more-users.
+Please join us on the "Perl Quality Assurance group":http://groups.google.com/group/perl-qa.
+
+New contributors, please read our "preferred workflow":https://github.com/schwern/test-more/wiki/Preferred-workflow for information about how we like to use Git and Github.

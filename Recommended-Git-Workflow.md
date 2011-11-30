@@ -38,7 +38,8 @@ For each issue you work on, do not work in the Test-Builder1.5 branch.  Make you
 
     # You're now in a local feature branch tracking upstream/Test-Builder1.5
     # Work normally, commit often
-    ...work work work...
+    ...edit test add commit...
+    ...edit test add commit...
 
     # When you commit, please mention the issue number in the commit message
     # Like "For #123".
@@ -49,13 +50,15 @@ For each issue you work on, do not work in the Test-Builder1.5 branch.  Make you
     git pull --rebase
 
     ...fix conflicts...
-    ...work work work...
+    ...edit test add commit...
+    ...edit test add commit...
 
     # Get more updates
     git pull --rebase
 
     ...fix conflicts...
-    ...work work work DONE!
+    ...edit test add commit...
+    ...DONE!
 
     # One last check for updates
     git pull --rebase
@@ -66,7 +69,7 @@ For each issue you work on, do not work in the Test-Builder1.5 branch.  Make you
     prove -lr t
 
     # Push your branch to Github
-    git push origin issue/123
+    git push -u origin issue/123
 
     Issue a pull request on Github.
     See http://help.github.com/send-pull-requests/ for instructions. 
@@ -75,3 +78,27 @@ For each issue you work on, do not work in the Test-Builder1.5 branch.  Make you
 Branching off upstream/Test-Builder1.5 instead of your Test-Builder1.5 means you can update in one step (git pull) instead of two (first pull from upstream to origin and then from origin to your branch).
 
 If you're comfortable with it, I would recommend a rebase/pull (`git pull --rebase`)to update your branch with my changes rather than the normal merge/pull.  This will provide a cleaner and easier to review history.  If you're not comfortable, just use `git pull` and we'll cope with the extra merge points.
+
+## After the push
+
+After you push and issue the pull request, you may want to do more work on the branch.  Probably it will be reviewed and there will be some bits to fix.  The process is very similar to the above, except you want to *merge* instead of *rebase*.  Rebase will rewrite your commits and you won't be able to push normally.
+
+    # After you've pushed and issued a pull request.
+    # If you want to do more work...
+
+    ...edit test add commit...
+    ...edit test add commit...
+
+    # Get the updates from upstream
+    # It's important to *not* use --rebase
+    git pull
+
+    ...fix conflicts...
+
+    # Run the whole test suite
+    prove -lr t
+
+    # Ready to submit more work
+    git push
+
+That's it.  The only difference is `git pull` instead of `git pull --rebase`.

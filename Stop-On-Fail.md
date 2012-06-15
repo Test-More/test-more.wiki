@@ -50,7 +50,7 @@ That might work for Test::More, but Test modules on CPAN are also written with T
 
 ### Stop after the next `diag()`
 
-As heuristics go, this isn't too bad, but there's no guarantee of it.  It's arguable whether this is acceptable.
+As heuristics go, this isn't too bad, but there's no guarantee of it.  It's arguable whether this is acceptable. It will not be sufficient where the test script uses more than one `diag()` after the `ok()` in order to describe the problem.
 
 ### Stop after the next `ok`.
 

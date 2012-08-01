@@ -1,4 +1,5 @@
 If you're new to git and Github, [Help.GitHub](http://help.github.com/) is the place to start.
+If you're new to Perl/CPAN development, see [New to CPAN Development](https://github.com/schwern/test-more/wiki/New-To-CPAN-Development).
 
 ## 1. [Add](https://github.com/schwern/test-more/issues/new) or [find](https://github.com/schwern/test-more/issues) an issue covering what you want to do.
 

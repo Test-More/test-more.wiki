@@ -1,3 +1,5 @@
+## What is test-more?
+
 Test::More is the most popular library for writing tests in Perl.
 
     use Test::More tests => 1;
@@ -17,4 +19,10 @@ test-more contains four libraries.
 
 Please join us on the [Perl Quality Assurance group](http://groups.google.com/group/perl.qa) and in the [issue tracker](http://github.com/schwern/test-more/issues).  We enjoy hearing from you and use the issue tracker liberally.
 
-New contributors, please read our [preferred workflow](https://github.com/schwern/test-more/wiki/Preferred-workflow) for information about how we like to use Git and Github.  Have a look at some [easy tasks](https://github.com/schwern/test-more/issues?labels=Easy).
+## Useful links for contributors...
+
+* Please read our [preferred workflow](https://github.com/schwern/test-more/wiki/Preferred-workflow) for information about how we like to use Git and Github.
+* Have a look at some [easy tasks](https://github.com/schwern/test-more/issues?labels=Easy).
+* If you're new to Perl and CPAN development, [we have help for how to work on a Perl module](https://github.com/schwern/test-more/wiki/New-To-CPAN-Development).
+* [You started work in master and find you want to move it to a branch](https://github.com/schwern/test-more/wiki/Moving-Already-Committed-Work-To-A-Branch)?
+* Testing a test library has [some special rules](https://github.com/schwern/test-more/wiki/Writing-tests).

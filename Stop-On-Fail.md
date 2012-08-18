@@ -15,9 +15,9 @@ A simple version of `is()` looks like this:
 
         # Prints out the failure diagnostics.
         $tb->diag(<<DIAGNOSTIC);
-  have: '$have'
-  want: '$want'
-DIAGNOSTIC
+      have: '$have'
+      want: '$want'
+    DIAGNOSTIC
 
         return $ok;
     }

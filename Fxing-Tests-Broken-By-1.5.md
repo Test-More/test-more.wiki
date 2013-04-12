@@ -47,11 +47,22 @@ You have two choices...
 
 The former is preferred.  For example, often `summary` and `details` are used merely to find out how many tests were run which can be replaced with `Test::Builder->new->history->test_count`.  Sometimes you'll want a statistic we don't provide, in which case please [report that](issues/new) and we'll look into adding it.
 
-Keep in mind the test 
+Keep in mind the test will have to check if history is available.
+
+    my $tb = Test::Builder->new;
+    if( $tb->can("history") ) {
+        my $history = $tb->history;
+        ...code using TB2::History...
+    }
+    else {
+        ...original code using $tb->details or $tb->summary...
+    }
+
+This is a bit ugly.
 
 # TB2::Counter is missing
 
-This existed in an early alpha and has gone away.  You'll probably want to use TB2::History via `Test::Builder->new->history`.
+This existed in an early alpha and has gone away.  You'll probably want to use TB2::History via `Test::Builder->new->history`.  As above, check if `$builder->can("history")`.
 
 
 # Code uses a private method of Test::Builder

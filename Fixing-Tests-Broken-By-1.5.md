@@ -60,7 +60,9 @@ Keep in mind the test will have to check if history is available.
         ...original code using $tb->details or $tb->summary...
     }
 
-This is a bit ugly, there's a [request to make it less so](issues/315).
+Here's [an example](https://github.com/schwern/Test-Sims/commit/2e077d4b082a15374f2b52e4893f3f6299e2b79a).
+
+The alternative, turning on event storage, is ugly.  There's a [request to make it less so](issues/315).
 
 
 # TB2::Counter is missing

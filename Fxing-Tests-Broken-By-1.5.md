@@ -31,6 +31,29 @@ Test::Builder::Tester and Test::Tester have the advantage of shielding the test 
 
 # Test::Builder->details and ->summary throws an exception
 
+If you see this error...
+
+```
+Results are not stored by default (saves memory).  Consider using the
+statistical methods of the TB2::History object instead, accessable
+as Test::Builder->history.
+```
+
+This is a deliberate behavior change in Test::Builder 1.5.  `Test::Builder->details` and `Test::Builder->summary` now no longer work by default and will throw the above error.  This decision was to save memory.
+
+You have two choices...
+* Use a [TB2::History statistical method](https://metacpan.org/module/MSCHWERN/Test-Simple-1.005000_005/lib/TB2/History.pm#Statistics) instead.
+* Turn on event storage.
+
+The former is preferred.  For example, often `summary` and `details` are used merely to find out how many tests were run which can be replaced with `Test::Builder->new->history->test_count`.  Sometimes you'll want a statistic we don't provide, in which case please [report that](issues/new) and we'll look into adding it.
+
+Keep in mind the test 
+
+# TB2::Counter is missing
+
+This existed in an early alpha and has gone away.  You'll probably want to use TB2::History via `Test::Builder->new->history`.
+
+
 # Code uses a private method of Test::Builder
 
 # Problem is in an upstream module

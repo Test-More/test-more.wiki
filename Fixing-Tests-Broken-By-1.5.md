@@ -41,6 +41,8 @@ as Test::Builder->history.
 
 This is a deliberate behavior change in Test::Builder 1.5.  `Test::Builder->details` and `Test::Builder->summary` now no longer work by default and will throw the above error.  This decision was to save memory.
 
+Set `PERL5OPT=-MCarp::Always` when running the tests to see where the call is coming from in the library.  It seems there are some interesting tricks being played with the summary to figure out if the last test passed.
+
 You have two choices...
 * Use a [TB2::History statistical method](https://metacpan.org/module/MSCHWERN/Test-Simple-1.005000_005/lib/TB2/History.pm#Statistics) instead.
 * Turn on event storage.

@@ -2,6 +2,12 @@ This page is for help fixing the most common things broken by Test::Builder 1.5.
 
 # Code has exposed a bug in Test::Builder 1.5.
 
+* [Report the issue to test-more](issues/new)
+* Include a paste of the test failure
+* If possible, fix the bug
+
+*Do not* hack around the bug in the module.  We want to have that as an extended test suite.
+
 # Code is being too specific about behaviors in Test::Builder 1.5.
 
 For example, expecting a method to return exactly 1 or 0 instead of true or false.

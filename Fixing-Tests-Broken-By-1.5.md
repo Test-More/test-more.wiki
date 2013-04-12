@@ -58,7 +58,7 @@ Keep in mind the test will have to check if history is available.
         ...original code using $tb->details or $tb->summary...
     }
 
-This is a bit ugly.
+This is a bit ugly, there's a [request to make it less so](issues/315).
 
 
 # TB2::Counter is missing

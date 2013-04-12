@@ -14,6 +14,13 @@ In these cases, you'll be asked to judge if it's worth
 
 # Code uses a private method of Test::Builder
 
+# Problem is in an upstream module
+
+Sometimes the problem is in another Test module which is depends on such as Test::Class, Test::TCP or Test::SharedFork.
+
+* Note that it's an upstream problem
+* If the upstream module isn't already on the list, add it
+
 # Code is deeply intertwined with Test::Builder's naughty bits
 
 Examples include Test::Aggregate and Test::SharedFork.

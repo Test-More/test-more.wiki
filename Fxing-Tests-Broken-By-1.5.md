@@ -60,6 +60,7 @@ Keep in mind the test will have to check if history is available.
 
 This is a bit ugly.
 
+
 # TB2::Counter is missing
 
 This existed in an early alpha and has gone away.  You'll probably want to use TB2::History via `Test::Builder->new->history`.  As above, check if `$builder->can("history")`.
@@ -67,12 +68,19 @@ This existed in an early alpha and has gone away.  You'll probably want to use T
 
 # Code uses a private method of Test::Builder
 
+Change it to use public functions.  Common examples include...
+
+* `Test::Builder->_print($out)` change to `note()` or `my $fh = Test::Builder->output; print $fh $out;`
+* `Test::Builder->_try` change to use `eval { ... }`.
+
+
 # Problem is in an upstream module
 
 Sometimes the problem is in another Test module which is depends on such as Test::Class, Test::TCP or Test::SharedFork.
 
 * Note that it's an upstream problem
 * If the upstream module isn't already on the list, add it
+
 
 # Code is deeply intertwined with Test::Builder's naughty bits
 

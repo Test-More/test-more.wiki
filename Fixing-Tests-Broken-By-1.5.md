@@ -2,9 +2,9 @@ This page is for help fixing the most common things broken by Test::Builder 1.5.
 
 # Code has exposed a bug in Test::Builder 1.5.
 
-* [Report the issue to test-more](issues/new)
+* [Report the issue to test-more](http://github.com/schwern/test-more/issues/new)
 * Include a paste of the test failure
-* If possible, fix the bug, but [report the issue first](issues/new).
+* If possible, fix the bug, but [report the issue first](http://github.com/schwern/test-more/issues/new).
 
 *Do not* hack around the bug in the module.  We want to have that as an extended test suite.
 
@@ -47,7 +47,7 @@ You have two choices...
 * Use a [TB2::History statistical method](https://metacpan.org/module/MSCHWERN/Test-Simple-1.005000_005/lib/TB2/History.pm#Statistics) instead.
 * Turn on event storage.
 
-The former is preferred.  For example, often `summary` and `details` are used merely to find out how many tests were run which can be replaced with `Test::Builder->new->history->test_count`.  Sometimes you'll want a statistic we don't provide, in which case please [report that](issues/new) and we'll look into adding it.
+The former is preferred.  For example, often `summary` and `details` are used merely to find out how many tests were run which can be replaced with `Test::Builder->new->history->test_count`.  Sometimes you'll want a statistic we don't provide, in which case please [report that](http://github.com/schwern/test-more/issues/new) and we'll look into adding it.
 
 Keep in mind the test will have to check if history is available.
 
@@ -62,7 +62,7 @@ Keep in mind the test will have to check if history is available.
 
 Here's [an example](https://github.com/schwern/Test-Sims/commit/2e077d4b082a15374f2b52e4893f3f6299e2b79a).
 
-The alternative, turning on event storage, is ugly.  There's a [request to make it less so](issues/315).
+The alternative, turning on event storage, is ugly.  There's a [request to make it less so](http://github.com/schwern/test-more/issues/315).
 
 # TB2::Counter is missing
 

@@ -64,11 +64,13 @@ Here's [an example](https://github.com/schwern/Test-Sims/commit/2e077d4b082a1537
 
 The alternative, turning on event storage, is ugly.  There's a [request to make it less so](issues/315).
 
-
 # TB2::Counter is missing
 
 This existed in an early alpha and has gone away.  You'll probably want to use TB2::History via `Test::Builder->new->history`.  As above, check if `$builder->can("history")`.
 
+# Attempt to set a plan but a plan was already set.
+
+pdl - this affects about half a dozen modules - is this to do with TAP changes?
 
 # Code uses a private method of Test::Builder
 

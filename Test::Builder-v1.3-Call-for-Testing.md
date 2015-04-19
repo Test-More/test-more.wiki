@@ -37,8 +37,7 @@ print the test results to your screen.
 
     cpan EXODIST/Test-Simple-1.301001_105.tar.gz
 
-By default, CPAN.pm will print out test results, so you're good!  If it
-doesn't, you [XXX??? WTF??].
+By default, CPAN.pm will print out test results, so you're good!
 
 # What do I do once it's installed?
 

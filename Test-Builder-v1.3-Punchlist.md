@@ -24,3 +24,5 @@ Document written.  @rjbs and @exodist will publicize it this week.
 * Performance benchmarking; while specific workloads will vary, generally a ~15% slowdown on a "typical" workload is acceptable
   * Add patches to existing bechmarking tools in Test-Simple repo (ether and bulk88)
   * Run benchmarks on at least Linux (exodist) and Windows (volunteer needed)
+
+rjbs ran preliminary testing and found the change in speed well under 10%.  He will run again on a published branch, and will ask for Win32 results also.

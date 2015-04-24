@@ -15,7 +15,7 @@ Document written.  @rjbs and @exodist will publicize it this week.
 
 * bleadperl delta smoke with verbose harness output with latest stable and latest dev; review line-by-line diff (exodist and ether); should be no substantive changes (outside Test-Simple tests themselves)
 
-@exodist has done this and @rjbs reviewed.  rjbs will get ether's OK.
+@exodist [has done this](https://github.com/exodist/blead_stream_diff/blob/master/README) and @rjbs reviewed.  rjbs will get ether's OK.
 
 * Update CPAN delta smoke: compare test results for all of CPAN with latest stable and latest dev (andk, leont, xdg), on Perl verisions 5.8.1, 5.20.2; both with and without threads; expect no new changes from previous list of incompatible modules doing unsupported things
 

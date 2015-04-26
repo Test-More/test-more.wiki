@@ -35,7 +35,7 @@ print the test results to your screen.
 
 ## Installing with `cpan`
 
-    cpan EXODIST/Test-Simple-1.301001_107.tar.gz
+    cpan EXODIST/Test-Simple-1.301001_108.tar.gz
 
 By default, CPAN.pm will print out test results, so you're good!
 
@@ -54,7 +54,7 @@ issue](https://github.com/Test-More/test-more/issues/new)!
 Keep in mind that a very very few things are not supported going forward.  If
 you want to read about them, or see how you might be able to fix things on your
 own, you can read [the
-Test::Stream::Transition](https://metacpan.org/pod/release/EXODIST/Test-Simple-1.301001_107/lib/Test/Stream/Transition.pod)
+Test::Stream::Transition](https://metacpan.org/pod/release/EXODIST/Test-Simple-1.301001_108/lib/Test/Stream/Transition.pod)
 document.  If you don't want to read it, you can just submit an issue.  We'll
 give it a look and give you a diagnosis.
 

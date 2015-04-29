@@ -2,11 +2,11 @@
 
 * A single Test-Simple branch with proposed code and a corresponding Test-Simple dev release to CPAN (exodist)
 
-This is the `stream/master` branch, now released as _108.
+This is the `stream/master` branch, now released as _109.
 
 * Single document describing all known issues (exodist to write; andk to review)
 
-This is now [in the documentation](https://metacpan.org/pod/release/EXODIST/Test-Simple-1.301001_108/lib/Test/Stream/Transition.pod#THINGS-THAT-BREAK).
+This is now [in the documentation](https://metacpan.org/pod/release/EXODIST/Test-Simple-1.301001_109/lib/Test/Stream/Transition.pod#THINGS-THAT-BREAK).
 
 * Invite people to install latest dev in their daily perls for feedback
     * Write document explaining how to do so and how to roll-back (rjbs and exodist)

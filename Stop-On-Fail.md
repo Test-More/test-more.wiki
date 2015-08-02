@@ -1,5 +1,10 @@
 People want an option to have the test stop after the first failure.  This is a good idea, but the Test::Builder (and Test::Builder 1.5) design has an issue which makes this difficult to implement reliably.  It has to do with how test functions are written and failure diagnostics produced.
 
+## Note: This is trivial to do with Test::Stream
+
+https://github.com/Test-More/Test-Stream/commit/8988eb480e2b55486f0cdfea2650dfbcff3f8d79
+https://github.com/Test-More/Test-Stream/commit/dc1ea9d6f93b2b25bc01ea2e25bae4156164256c
+
 ## The Architecture Problem
 
 A simple version of `is()` looks like this:

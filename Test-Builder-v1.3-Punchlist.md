@@ -2,7 +2,7 @@
 
 * A single Test-Simple branch with proposed code and a corresponding Test-Simple dev release to CPAN (exodist)
 
-This is the `stream/master` branch, now released as _109.
+This is the `stream/master` branch, now released as Test-Simple-1.302013_014.
 
 * Single document describing all known issues (exodist to write; andk to review)
 
